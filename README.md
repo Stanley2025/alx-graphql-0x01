@@ -1,0 +1,1 @@
+graphql/apolloClient.ts, graphql/queries.ts, pages/_app.tsx
